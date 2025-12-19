@@ -1,0 +1,6 @@
+timestamp=[2025-11-08 17:14:46], mode=WORKBENCH_START, duration=0:00:07.528, duration_ms=7528, data={}
+timestamp=[2025-11-08 17:14:47], mode=WORKBENCH_UI_INIT, duration=0:00:00.550, duration_ms=550, data={editors_count=0, platform_editors_count=0, projects_count=0, platform_projects_count=0, active_platform_editor=false, projects=}
+timestamp=[2025-11-08 17:14:51], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:04.113, duration_ms=4113, data={}
+timestamp=[2025-11-08 17:16:14], mode=APP_CREATION, duration=0:00:36.376, duration_ms=36376, data={name=Data_copier, project_type=sdk, os=standalone, processor=psu_cortexa53, runtime=cpp, platform=u96v2_sbc_mp4d, application_type=application}
+timestamp=[2025-11-08 17:18:43], mode=PLATFORM_GENERATION, duration=0:00:45.608, duration_ms=45608, data={name=u96v2_sbc_mp4d}
+timestamp=[2025-11-08 17:18:53], mode=BUILD, duration=0:00:00.754, duration_ms=754, data={name=Data_copier, configuration=Debug, clean_build=false}
