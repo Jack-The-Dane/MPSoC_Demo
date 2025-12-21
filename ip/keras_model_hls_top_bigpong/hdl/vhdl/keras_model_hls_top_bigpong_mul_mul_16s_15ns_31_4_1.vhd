@@ -3,27 +3,27 @@ library IEEE;
 use IEEE.std_logic_1164.all;
 use IEEE.numeric_std.all;
 
-entity keras_model_hls_top_bigpong_mul_mul_16s_8ns_24_4_1_DSP48_10 is
+entity keras_model_hls_top_bigpong_mul_mul_16s_15ns_31_4_1_DSP48_10 is
 port (
     clk: in std_logic;
     rst: in std_logic;
     ce: in std_logic;
     a: in std_logic_vector(16 - 1 downto 0);
-    b: in std_logic_vector(8 - 1 downto 0);
-    p: out std_logic_vector(24 - 1 downto 0));
+    b: in std_logic_vector(15 - 1 downto 0);
+    p: out std_logic_vector(31 - 1 downto 0));
 
 end entity;
 
-architecture behav of keras_model_hls_top_bigpong_mul_mul_16s_8ns_24_4_1_DSP48_10 is
+architecture behav of keras_model_hls_top_bigpong_mul_mul_16s_15ns_31_4_1_DSP48_10 is
     signal a_cvt: signed(16 - 1 downto 0);
-    signal b_cvt: unsigned(8 - 1 downto 0);
-    signal p_cvt: signed(24 - 1 downto 0);
+    signal b_cvt: unsigned(15 - 1 downto 0);
+    signal p_cvt: signed(31 - 1 downto 0);
 
-    signal p_reg: signed(24 - 1 downto 0);
+    signal p_reg: signed(31 - 1 downto 0);
 
     signal a_reg: signed(16 - 1 downto 0) ; 
-    signal b_reg: unsigned(8 - 1 downto 0) ; 
-    signal p_reg_tmp: signed(24 - 1 downto 0);
+    signal b_reg: unsigned(15 - 1 downto 0) ; 
+    signal p_reg_tmp: signed(31 - 1 downto 0);
 begin
 
     a_cvt <= signed(a);
@@ -41,14 +41,14 @@ begin
         end if;
     end process;
 
-    p_cvt <= signed (resize(unsigned (signed (a_reg) * signed ('0' & b_reg)), 24));
+    p_cvt <= signed (resize(unsigned (signed (a_reg) * signed ('0' & b_reg)), 31));
     p <= std_logic_vector(p_reg);
 
 end architecture;
 Library IEEE;
 use IEEE.std_logic_1164.all;
 
-entity keras_model_hls_top_bigpong_mul_mul_16s_8ns_24_4_1 is
+entity keras_model_hls_top_bigpong_mul_mul_16s_15ns_31_4_1 is
     generic (
         ID : INTEGER;
         NUM_STAGE : INTEGER;
@@ -64,8 +64,8 @@ entity keras_model_hls_top_bigpong_mul_mul_16s_8ns_24_4_1 is
         dout : OUT STD_LOGIC_VECTOR(dout_WIDTH - 1 DOWNTO 0));
 end entity;
 
-architecture arch of keras_model_hls_top_bigpong_mul_mul_16s_8ns_24_4_1 is
-    component keras_model_hls_top_bigpong_mul_mul_16s_8ns_24_4_1_DSP48_10 is
+architecture arch of keras_model_hls_top_bigpong_mul_mul_16s_15ns_31_4_1 is
+    component keras_model_hls_top_bigpong_mul_mul_16s_15ns_31_4_1_DSP48_10 is
         port (
             clk : IN STD_LOGIC;
             rst : IN STD_LOGIC;
@@ -78,7 +78,7 @@ architecture arch of keras_model_hls_top_bigpong_mul_mul_16s_8ns_24_4_1 is
 
 
 begin
-    keras_model_hls_top_bigpong_mul_mul_16s_8ns_24_4_1_DSP48_10_U :  component keras_model_hls_top_bigpong_mul_mul_16s_8ns_24_4_1_DSP48_10
+    keras_model_hls_top_bigpong_mul_mul_16s_15ns_31_4_1_DSP48_10_U :  component keras_model_hls_top_bigpong_mul_mul_16s_15ns_31_4_1_DSP48_10
     port map (
         clk => clk,
         rst => reset,

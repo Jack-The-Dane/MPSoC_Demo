@@ -6,7 +6,7 @@
 module keras_model_hls_top_bigpong_layer_3_weights_V_0_0_rom (
 addr0, ce0, q0, clk);
 
-parameter DWIDTH = 9;
+parameter DWIDTH = 8;
 parameter AWIDTH = 8;
 parameter MEM_SIZE = 160;
 
@@ -43,7 +43,7 @@ module keras_model_hls_top_bigpong_layer_3_weights_V_0_0(
     ce0,
     q0);
 
-parameter DataWidth = 32'd9;
+parameter DataWidth = 32'd8;
 parameter AddressRange = 32'd160;
 parameter AddressWidth = 32'd8;
 input reset;

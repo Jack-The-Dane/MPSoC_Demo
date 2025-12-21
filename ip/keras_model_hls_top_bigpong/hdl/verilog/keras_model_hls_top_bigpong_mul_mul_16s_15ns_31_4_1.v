@@ -1,20 +1,20 @@
 
 `timescale 1 ns / 1 ps
 
-  module keras_model_hls_top_bigpong_mul_mul_16s_8ns_24_4_1_DSP48_10(clk, rst, ce, a, b, p);
+  module keras_model_hls_top_bigpong_mul_mul_16s_15ns_31_4_1_DSP48_10(clk, rst, ce, a, b, p);
 input clk;
 input rst;
 input ce;
 input signed [16 - 1 : 0] a;
-input [8 - 1 : 0] b;
-output signed [24 - 1 : 0] p;
+input [15 - 1 : 0] b;
+output signed [31 - 1 : 0] p;
 
-reg signed [24 - 1 : 0] p_reg; 
+reg signed [31 - 1 : 0] p_reg; 
 
 reg signed [16 - 1 : 0] a_reg; 
-reg [8 - 1 : 0] b_reg; 
+reg [15 - 1 : 0] b_reg; 
 
-reg signed [24 - 1 : 0] p_reg_tmp; 
+reg signed [31 - 1 : 0] p_reg_tmp; 
 
 always @ (posedge clk) begin
     if (ce) begin
@@ -29,7 +29,7 @@ assign p = p_reg;
 
 endmodule
 `timescale 1 ns / 1 ps
-module keras_model_hls_top_bigpong_mul_mul_16s_8ns_24_4_1(
+module keras_model_hls_top_bigpong_mul_mul_16s_15ns_31_4_1(
     clk,
     reset,
     ce,
@@ -51,7 +51,7 @@ output[dout_WIDTH - 1:0] dout;
 
 
 
-keras_model_hls_top_bigpong_mul_mul_16s_8ns_24_4_1_DSP48_10 keras_model_hls_top_bigpong_mul_mul_16s_8ns_24_4_1_DSP48_10_U(
+keras_model_hls_top_bigpong_mul_mul_16s_15ns_31_4_1_DSP48_10 keras_model_hls_top_bigpong_mul_mul_16s_15ns_31_4_1_DSP48_10_U(
     .clk( clk ),
     .rst( reset ),
     .ce( ce ),

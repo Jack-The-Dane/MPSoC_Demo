@@ -264,7 +264,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>cf9c771a</spirit:value>
+            <spirit:value>096e5147</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -280,7 +280,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>d62d4db3</spirit:value>
+            <spirit:value>74780cf0</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -296,7 +296,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>b44435c6</spirit:value>
+            <spirit:value>5202b3b2</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -312,7 +312,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>045bab80</spirit:value>
+            <spirit:value>0fc15d71</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -741,15 +741,15 @@
         <spirit:fileType>verilogSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
+        <spirit:name>hdl/verilog/keras_model_hls_top_bigpong_mac_muladd_7s_16s_24ns_24_4_1.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+      <spirit:file>
         <spirit:name>hdl/verilog/keras_model_hls_top_bigpong_mac_muladd_8s_10ns_1s_17_4_1.v</spirit:name>
         <spirit:fileType>verilogSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
         <spirit:name>hdl/verilog/keras_model_hls_top_bigpong_mac_muladd_8s_16s_24ns_24_4_1.v</spirit:name>
-        <spirit:fileType>verilogSource</spirit:fileType>
-      </spirit:file>
-      <spirit:file>
-        <spirit:name>hdl/verilog/keras_model_hls_top_bigpong_mac_muladd_9s_16s_24ns_24_4_1.v</spirit:name>
         <spirit:fileType>verilogSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
@@ -777,7 +777,7 @@
         <spirit:fileType>verilogSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>hdl/verilog/keras_model_hls_top_bigpong_mul_mul_16s_8ns_24_4_1.v</spirit:name>
+        <spirit:name>hdl/verilog/keras_model_hls_top_bigpong_mul_mul_16s_15ns_31_4_1.v</spirit:name>
         <spirit:fileType>verilogSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
@@ -896,17 +896,17 @@
         <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
       </spirit:file>
       <spirit:file>
+        <spirit:name>hdl/verilog/keras_model_hls_top_bigpong_mac_muladd_7s_16s_24ns_24_4_1.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+        <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
+      </spirit:file>
+      <spirit:file>
         <spirit:name>hdl/verilog/keras_model_hls_top_bigpong_mac_muladd_8s_10ns_1s_17_4_1.v</spirit:name>
         <spirit:fileType>verilogSource</spirit:fileType>
         <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
       </spirit:file>
       <spirit:file>
         <spirit:name>hdl/verilog/keras_model_hls_top_bigpong_mac_muladd_8s_16s_24ns_24_4_1.v</spirit:name>
-        <spirit:fileType>verilogSource</spirit:fileType>
-        <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
-      </spirit:file>
-      <spirit:file>
-        <spirit:name>hdl/verilog/keras_model_hls_top_bigpong_mac_muladd_9s_16s_24ns_24_4_1.v</spirit:name>
         <spirit:fileType>verilogSource</spirit:fileType>
         <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
       </spirit:file>
@@ -941,7 +941,7 @@
         <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>hdl/verilog/keras_model_hls_top_bigpong_mul_mul_16s_8ns_24_4_1.v</spirit:name>
+        <spirit:name>hdl/verilog/keras_model_hls_top_bigpong_mul_mul_16s_15ns_31_4_1.v</spirit:name>
         <spirit:fileType>verilogSource</spirit:fileType>
         <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
       </spirit:file>
@@ -1041,15 +1041,15 @@
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
+        <spirit:name>hdl/vhdl/keras_model_hls_top_bigpong_mac_muladd_7s_16s_24ns_24_4_1.vhd</spirit:name>
+        <spirit:fileType>vhdlSource</spirit:fileType>
+      </spirit:file>
+      <spirit:file>
         <spirit:name>hdl/vhdl/keras_model_hls_top_bigpong_mac_muladd_8s_10ns_1s_17_4_1.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
         <spirit:name>hdl/vhdl/keras_model_hls_top_bigpong_mac_muladd_8s_16s_24ns_24_4_1.vhd</spirit:name>
-        <spirit:fileType>vhdlSource</spirit:fileType>
-      </spirit:file>
-      <spirit:file>
-        <spirit:name>hdl/vhdl/keras_model_hls_top_bigpong_mac_muladd_9s_16s_24ns_24_4_1.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
@@ -1077,7 +1077,7 @@
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>hdl/vhdl/keras_model_hls_top_bigpong_mul_mul_16s_8ns_24_4_1.vhd</spirit:name>
+        <spirit:name>hdl/vhdl/keras_model_hls_top_bigpong_mul_mul_16s_15ns_31_4_1.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
@@ -1107,7 +1107,7 @@
       <spirit:file>
         <spirit:name>hdl/vhdl/keras_model_hls_top_bigpong.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
-        <spirit:userFileType>CHECKSUM_90eee193</spirit:userFileType>
+        <spirit:userFileType>CHECKSUM_3fe4e967</spirit:userFileType>
       </spirit:file>
     </spirit:fileSet>
     <spirit:fileSet>
@@ -1153,17 +1153,17 @@
         <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
       </spirit:file>
       <spirit:file>
+        <spirit:name>hdl/vhdl/keras_model_hls_top_bigpong_mac_muladd_7s_16s_24ns_24_4_1.vhd</spirit:name>
+        <spirit:fileType>vhdlSource</spirit:fileType>
+        <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
+      </spirit:file>
+      <spirit:file>
         <spirit:name>hdl/vhdl/keras_model_hls_top_bigpong_mac_muladd_8s_10ns_1s_17_4_1.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
         <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
       </spirit:file>
       <spirit:file>
         <spirit:name>hdl/vhdl/keras_model_hls_top_bigpong_mac_muladd_8s_16s_24ns_24_4_1.vhd</spirit:name>
-        <spirit:fileType>vhdlSource</spirit:fileType>
-        <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
-      </spirit:file>
-      <spirit:file>
-        <spirit:name>hdl/vhdl/keras_model_hls_top_bigpong_mac_muladd_9s_16s_24ns_24_4_1.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
         <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
       </spirit:file>
@@ -1198,7 +1198,7 @@
         <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>hdl/vhdl/keras_model_hls_top_bigpong_mul_mul_16s_8ns_24_4_1.vhd</spirit:name>
+        <spirit:name>hdl/vhdl/keras_model_hls_top_bigpong_mul_mul_16s_15ns_31_4_1.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
         <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
       </spirit:file>
@@ -1285,7 +1285,7 @@
     </spirit:parameter>
     <spirit:parameter>
       <spirit:name>clk_period</spirit:name>
-      <spirit:value spirit:id="PARAM_VALUE.clk_period" spirit:order="2">20</spirit:value>
+      <spirit:value spirit:id="PARAM_VALUE.clk_period" spirit:order="2">10</spirit:value>
     </spirit:parameter>
     <spirit:parameter>
       <spirit:name>machine</spirit:name>
@@ -1314,8 +1314,8 @@
       </xilinx:taxonomies>
       <xilinx:displayName>Keras_model_hls_top_bigpong</xilinx:displayName>
       <xilinx:definitionSource>HLS</xilinx:definitionSource>
-      <xilinx:coreRevision>2114398362</xilinx:coreRevision>
-      <xilinx:coreCreationDateTime>2025-12-19T13:43:01Z</xilinx:coreCreationDateTime>
+      <xilinx:coreRevision>2114401629</xilinx:coreRevision>
+      <xilinx:coreCreationDateTime>2025-12-21T20:09:39Z</xilinx:coreCreationDateTime>
       <xilinx:sdxKernelAttributes>
         <xilinx:sdx_kernel>true</xilinx:sdx_kernel>
         <xilinx:sdx_kernel_type>hls</xilinx:sdx_kernel_type>
@@ -1324,9 +1324,9 @@
     <xilinx:packagingInfo>
       <xilinx:xilinxVersion>2020.2</xilinx:xilinxVersion>
       <xilinx:checksum xilinx:scope="busInterfaces" xilinx:value="5540b6df"/>
-      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="931adc23"/>
+      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="0fded904"/>
       <xilinx:checksum xilinx:scope="ports" xilinx:value="ba0fbfb8"/>
-      <xilinx:checksum xilinx:scope="parameters" xilinx:value="f4c919ea"/>
+      <xilinx:checksum xilinx:scope="parameters" xilinx:value="0ea08c83"/>
     </xilinx:packagingInfo>
   </spirit:vendorExtensions>
 </spirit:component>

@@ -8,7 +8,7 @@ use ieee.std_logic_unsigned.all;
 
 entity keras_model_hls_top_bigpong_weights_layer_2_bias_V_rom is 
     generic(
-             DWIDTH     : integer := 6; 
+             DWIDTH     : integer := 5; 
              AWIDTH     : integer := 5; 
              MEM_SIZE    : integer := 32
     ); 
@@ -26,12 +26,12 @@ architecture rtl of keras_model_hls_top_bigpong_weights_layer_2_bias_V_rom is
 signal addr0_tmp : std_logic_vector(AWIDTH-1 downto 0); 
 type mem_array is array (0 to MEM_SIZE-1) of std_logic_vector (DWIDTH-1 downto 0); 
 signal mem : mem_array := (
-    0 => "001001", 1 => "000010", 2 => "111001", 3 => "000000", 4 => "110111", 
-    5 => "111101", 6 to 8=> "000000", 9 => "111010", 10 => "000000", 11 => "111110", 
-    12 => "000110", 13 => "000010", 14 => "000111", 15 => "000000", 16 => "001010", 
-    17 to 18=> "111100", 19 => "111010", 20 => "111001", 21 => "100101", 22 => "000010", 
-    23 => "111111", 24 => "010100", 25 => "001010", 26 => "110011", 27 => "000000", 
-    28 => "001000", 29 => "111000", 30 => "010010", 31 => "010011" );
+    0 => "00011", 1 => "11110", 2 => "00001", 3 => "00000", 4 => "11001", 
+    5 => "00001", 6 => "11101", 7 to 8=> "11110", 9 => "11101", 10 => "00010", 
+    11 => "00101", 12 => "11111", 13 => "00011", 14 => "00010", 15 => "11110", 
+    16 => "00001", 17 => "11011", 18 => "11101", 19 => "11110", 20 => "11101", 
+    21 => "11110", 22 => "10111", 23 to 24=> "11100", 25 => "11110", 26 => "11011", 
+    27 => "11100", 28 => "00011", 29 => "11010", 30 => "11111", 31 => "11011" );
 
 
 begin 
@@ -65,7 +65,7 @@ use IEEE.std_logic_1164.all;
 
 entity keras_model_hls_top_bigpong_weights_layer_2_bias_V is
     generic (
-        DataWidth : INTEGER := 6;
+        DataWidth : INTEGER := 5;
         AddressRange : INTEGER := 32;
         AddressWidth : INTEGER := 5);
     port (

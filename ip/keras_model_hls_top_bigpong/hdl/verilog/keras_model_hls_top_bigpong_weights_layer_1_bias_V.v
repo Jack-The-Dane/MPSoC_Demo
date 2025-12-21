@@ -6,7 +6,7 @@
 module keras_model_hls_top_bigpong_weights_layer_1_bias_V_rom (
 addr0, ce0, q0, clk);
 
-parameter DWIDTH = 6;
+parameter DWIDTH = 4;
 parameter AWIDTH = 4;
 parameter MEM_SIZE = 16;
 
@@ -43,7 +43,7 @@ module keras_model_hls_top_bigpong_weights_layer_1_bias_V(
     ce0,
     q0);
 
-parameter DataWidth = 32'd6;
+parameter DataWidth = 32'd4;
 parameter AddressRange = 32'd16;
 parameter AddressWidth = 32'd4;
 input reset;

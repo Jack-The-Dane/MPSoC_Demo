@@ -4,11 +4,11 @@
 // ==============================================================
 `timescale 1 ns / 1 ps
 
-module keras_model_hls_top_bigpong_mac_muladd_9s_16s_24ns_24_4_1_DSP48_6(
+module keras_model_hls_top_bigpong_mac_muladd_7s_16s_24ns_24_4_1_DSP48_6(
     input clk,
     input rst,
     input ce,
-    input  [9 - 1:0] in0,
+    input  [7 - 1:0] in0,
     input  [16 - 1:0] in1,
     input  [24 - 1:0] in2,
     output [24 - 1:0]  dout);
@@ -43,7 +43,7 @@ assign dout = p_reg;
 
 endmodule
 `timescale 1 ns / 1 ps
-module keras_model_hls_top_bigpong_mac_muladd_9s_16s_24ns_24_4_1(
+module keras_model_hls_top_bigpong_mac_muladd_7s_16s_24ns_24_4_1(
     clk,
     reset,
     ce,
@@ -68,7 +68,7 @@ output[dout_WIDTH - 1:0] dout;
 
 
 
-keras_model_hls_top_bigpong_mac_muladd_9s_16s_24ns_24_4_1_DSP48_6 keras_model_hls_top_bigpong_mac_muladd_9s_16s_24ns_24_4_1_DSP48_6_U(
+keras_model_hls_top_bigpong_mac_muladd_7s_16s_24ns_24_4_1_DSP48_6 keras_model_hls_top_bigpong_mac_muladd_7s_16s_24ns_24_4_1_DSP48_6_U(
     .clk( clk ),
     .rst( reset ),
     .ce( ce ),
